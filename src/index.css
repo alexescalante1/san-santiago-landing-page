@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+/* Dark mode driven by [data-theme="dark"] on <html> (set before paint by an
+   inline script in index.html, then controlled by ThemeProvider). */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ──────────────────────────────────────────────────────────────
+   RAW PALETTE — valores fijos (no cambian con el tema).
+   Disponibles como utilidades: bg-gold-500, text-guinda-600, etc.
+   ────────────────────────────────────────────────────────────── */
+@theme {
+  --color-gold-50: #fbf6ec;
+  --color-gold-100: #f5e8cf;
+  --color-gold-200: #ecd5a3;
+  --color-gold-300: #e0bb6c;
+  --color-gold-400: #d4a24a;
+  --color-gold-500: #c5882f;
+  --color-gold-600: #a66e22;
+  --color-gold-700: #855619;
+  --color-gold-800: #6b4514;
+  --color-gold-900: #4a2f0e;
+
+  --color-guinda-600: #8e1d2e;
+  --color-guinda-700: #6f1623;
+
+  --font-display: "Fraunces Variable", Georgia, serif;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-slow: 900ms;
+  --duration-base: 600ms;
+}
+
+/* ──────────────────────────────────────────────────────────────
+   SEMANTIC TOKENS — cambian según el tema. La UI usa SIEMPRE estos
+   (bg-surface, text-content, text-muted, border-line, text-accent…),
+   no los hex crudos, para que claro/oscuro funcionen automáticamente.
+   `inline` hace que las utilidades referencien la var viva (live).
+   ────────────────────────────────────────────────────────────── */
+@theme inline {
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-content: var(--content);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-line: var(--line);
+}
+
+/* LIGHT (también el fallback por defecto) */
+:root,
+[data-theme="light"] {
+  --surface: #fdfaf3; /* crema */
+  --surface-2: #f6efe0;
+  --content: #1f1a12; /* tinta cálida */
+  --muted: #6b6149;
+  --accent: #a66e22; /* dorado profundo */
+  --accent-strong: #855619;
+  --line: rgba(133, 86, 25, 0.18);
+}
+
+/* DARK (tema por defecto del sitio) */
+[data-theme="dark"] {
+  --surface: #14110b; /* casi negro cálido */
+  --surface-2: #1f1a12;
+  --content: #f5ecd8; /* crema clara */
+  --muted: #c9bda0;
+  --accent: #d4a24a; /* dorado que brilla en oscuro */
+  --accent-strong: #e0bb6c;
+  --line: rgba(212, 162, 74, 0.22);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--surface);
+  color: var(--content);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition:
+    background-color 0.4s var(--ease-out-soft),
+    color 0.4s var(--ease-out-soft);
+}
+
+/* Lenis: la librería controla el scroll */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+/* Accesibilidad: red de seguridad para quien prefiere menos movimiento */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
