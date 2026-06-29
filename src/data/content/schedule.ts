@@ -7,18 +7,18 @@
 import type { PreliminaryEvent, ScheduleDay } from '../types/festival'
 
 export const PRELIMINARY_EVENTS: PreliminaryEvent[] = [
+  { date: 'Sábado 11 de julio', time: '6:00 p.m.', title: 'Ensayo general' },
   {
-    date: 'Sábado 13 de julio',
+    date: 'Lunes 13 de julio',
     time: '6:00 p.m.',
     title:
       'Misa de salud en honor al Apóstol San Santiago (iglesia del C.P. Jayllihuaya)',
   },
-  { date: 'Miércoles 17 de julio', time: '6:00 p.m.', title: 'Ensayo general' },
-  { date: 'Sábado 20 de julio', time: '6:00 p.m.', title: 'Ensayo general' },
-  { date: 'Miércoles 24 de julio', time: '6:00 p.m.', title: 'Ensayo general' },
-  { date: 'Viernes 26 de julio', time: '6:00 p.m.', title: 'Ensayo general' },
+  { date: 'Sábado 18 de julio', time: '6:00 p.m.', title: 'Ensayo general' },
+  { date: 'Domingo 19 de julio', time: '6:00 p.m.', title: 'Ensayo general' },
+  { date: 'Domingo 26 de julio', time: '6:00 p.m.', title: 'Ensayo general' },
   {
-    date: 'Sábado 27 de julio',
+    date: 'Lunes 27 de julio',
     time: '9:00 a.m.',
     title: 'Entrega de trajes (domicilio del presidente) y ensayo final',
   },
@@ -105,7 +105,7 @@ export const SCHEDULE: ScheduleDay[] = [
       { time: '2:00 p.m.', title: 'Presentación de grupos musicales del momento' },
       {
         time: '5:00 p.m.',
-        title: 'Entrega de cargo al presidente 2025 (Sr. Efraín Vicente Mamani Mamani)',
+        title: 'Entrega de cargo al presidente entrante de la siguiente gestión',
         highlight: true,
       },
     ],

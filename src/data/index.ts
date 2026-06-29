@@ -15,7 +15,6 @@ export type {
   Location,
   Anniversary,
   PresidentialCouple,
-  IncomingPresident,
   Directiva,
   Prayer,
   InvitationLetter,

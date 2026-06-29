@@ -12,7 +12,7 @@ export const GROUP_NAME = 'La Poderosa y Única Morenada Central Jayllihuaya'
 export const DANCE_TYPE = DanceType.Morenada
 export const PATRON_SAINT = 'Apóstol Santiago'
 export const TAGLINE = 'Con Fe y Devoción al Santo Patrón'
-export const YEAR = 2024
+export const YEAR = 2026
 export const EVENT_DATES_LABEL = '28, 29, 30 y 31 de julio'
 
 export const LOCATION: Location = {

@@ -33,17 +33,9 @@ export interface PresidentialCouple {
   children?: string[]
 }
 
-/** Incoming president who receives the charge for the next year. */
-export interface IncomingPresident {
-  name: string
-  /** When the charge is handed over, e.g. "31 de julio". */
-  handoverDate: string
-}
-
-/** Board / leadership for the current and next management. */
+/** Board / leadership for the current management. */
 export interface Directiva {
   current: PresidentialCouple
-  incoming: IncomingPresident
 }
 
 /** Prayer to the patron saint. */
