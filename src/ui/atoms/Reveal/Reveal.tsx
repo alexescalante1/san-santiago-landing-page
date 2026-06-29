@@ -25,7 +25,12 @@ export function Reveal({ children, delay = 0, y = 24, className }: RevealProps) 
       className={className}
       initial={reduceMotion ? false : { opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.3 }}
+      // Dispara cuando el BORDE SUPERIOR entra (~100px en viewport), no cuando un
+      // % del elemento es visible. `amount` (fracción) dependía de la altura: en
+      // secciones altas (ej. Bloques en 1 columna en móvil) el 30% recién entraba
+      // tras scrollear mucho → la sección quedaba invisible ("scroll vacío") y
+      // aparecía de golpe. Con `margin` el trigger es independiente de la altura.
+      viewport={{ once: true, margin: '0px 0px -100px 0px' }}
       transition={{
         duration: 0.9,
         delay,
