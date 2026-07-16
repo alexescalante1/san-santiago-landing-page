@@ -23,7 +23,6 @@ export function Blocks() {
           {FESTIVAL.blocks.map((block) => (
             <BlockCard
               key={block.order}
-              order={block.order}
               name={block.name}
               presidents={block.presidents}
               confirmed={block.confirmed}

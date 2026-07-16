@@ -4,18 +4,10 @@
  * Featured main band + grid of amenizing musical groups + choreographer credit.
  */
 
-import { FESTIVAL, BandKind } from '@/data'
+import { FESTIVAL } from '@/data'
 import { Section } from '@/ui/templates/Section'
 import { SectionHeading } from '@/ui/molecules/SectionHeading'
 import { MusicalGroupCard } from '@/ui/molecules/MusicalGroupCard'
-
-/** Spanish label for each band kind (presentation concern → lives in UI). */
-const KIND_LABEL: Record<BandKind, string> = {
-  [BandKind.Brass]: 'Banda',
-  [BandKind.Cumbia]: 'Cumbia',
-  [BandKind.Orchestra]: 'Orquesta',
-  [BandKind.Folk]: 'Folclórico',
-}
 
 export function Bands() {
   const { mainBand, musicalGroups, choreographer } = FESTIVAL
@@ -35,7 +27,6 @@ export function Bands() {
             name={mainBand.name}
             director={mainBand.director}
             tagline={mainBand.slogan}
-            kindLabel={mainBand.role}
             image={mainBand.image}
           />
         </div>
@@ -46,7 +37,6 @@ export function Bands() {
               key={group.name}
               name={group.name}
               tagline={group.tagline}
-              kindLabel={group.kind ? KIND_LABEL[group.kind] : undefined}
               image={group.image}
             />
           ))}
