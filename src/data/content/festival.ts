@@ -4,12 +4,12 @@
  * Composes the per-domain content into a single `FESTIVAL` object validated
  * against the `Festival` interface. Edit each piece in its own content file.
  *
- * NOTE: 2024 sample data — update each domain file for the current management.
+ * Datos de la invitación física oficial 2026 (ver
+ * invitacion_fisica/TRANSCRIPCION-INVITACION-2026.md).
  */
 
 import type { Festival } from '../types/festival'
 import {
-  ANNIVERSARY,
   DANCE_TYPE,
   EVENT_DATES_LABEL,
   GROUP_NAME,
@@ -23,8 +23,7 @@ import { PRAYER } from './prayer'
 import { INVITATION_LETTER } from './letter'
 import { PRELIMINARY_EVENTS, SCHEDULE } from './schedule'
 import { BLOCKS } from './blocks'
-import { CHOREOGRAPHER, MAIN_BAND, MUSICAL_GROUPS } from './bands'
-import { CREDITS } from './credits'
+import { MAIN_BAND, MUSICAL_GROUPS } from './bands'
 
 export const FESTIVAL: Festival = {
   groupName: GROUP_NAME,
@@ -34,7 +33,6 @@ export const FESTIVAL: Festival = {
   year: YEAR,
   eventDatesLabel: EVENT_DATES_LABEL,
   location: LOCATION,
-  anniversary: ANNIVERSARY,
   directiva: DIRECTIVA,
   prayer: PRAYER,
   invitationLetter: INVITATION_LETTER,
@@ -43,6 +41,4 @@ export const FESTIVAL: Festival = {
   blocks: BLOCKS,
   mainBand: MAIN_BAND,
   musicalGroups: MUSICAL_GROUPS,
-  choreographer: CHOREOGRAPHER,
-  credits: CREDITS,
 }

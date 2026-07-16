@@ -1,5 +1,5 @@
 /**
- * Prayer to the patron saint (literal transcription of the 2024 invitation).
+ * Prayer to the patron saint (literal transcription of the 2026 invitation).
  */
 
 import type { Prayer } from '../types/festival'
@@ -7,13 +7,12 @@ import type { Prayer } from '../types/festival'
 export const PRAYER: Prayer = {
   title: 'Oración',
   body:
-    'Milagroso Apóstol Santiago tu desde tu santuario manifestaste tu vehemencia y ' +
-    'tu compasión hacia todos los que solicitando tu amparo. Te consagramos nuestras ' +
-    'vidas. Nuestros trabajos, nuestro dolor, danos la paz, la justicia y prosperidad ' +
-    'a tus devotos. Oh apóstol Santiago a tus pies venimos para meditar tus virtudes y ' +
-    'celebrar tus alabanzas, tu serás el imán de nuestro deseo, reanima las fuerzas ' +
-    'perdidas del corazón para así amarte como mereces. Así mismo crezcan en números ' +
-    'tus devotos practicando más tu culto de veneración y propagando la devoción para ' +
-    'vuestra gloria.',
+    'Apóstol Santiago, patrón de los peregrinos y guía en el camino, te pedimos que ' +
+    'intercedas por nuestra familia. Que la paz y la unidad reine en nuestro hogar, y ' +
+    'que nunca falte la fidelidad y el amor entre nosotros. ' +
+    'Ayúdanos a superar las dificultades y a perseverar en nuestro compromiso. Con tu ' +
+    'ayuda, queremos construir una familia llena de alegría y bendiciones, siguiendo el ' +
+    'ejemplo de Jesucristo y la Santa Virgen. Amén.',
   imageCaption: 'Santo Patrón Santiago Apóstol',
+  image: '/img/santiago-apostol.webp',
 }

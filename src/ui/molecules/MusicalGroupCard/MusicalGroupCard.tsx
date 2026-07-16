@@ -15,6 +15,8 @@ export interface MusicalGroupCardProps {
   kindLabel?: string
   director?: string
   featured?: boolean
+  /** Public path to the group's promo image (poster). */
+  image?: string
 }
 
 export function MusicalGroupCard({
@@ -23,9 +25,18 @@ export function MusicalGroupCard({
   kindLabel,
   director,
   featured = false,
+  image,
 }: MusicalGroupCardProps) {
   return (
     <CornerFrame accent={featured} className="flex h-full flex-col gap-2 p-6">
+      {image && (
+        <img
+          src={image}
+          alt={name}
+          loading="lazy"
+          className={`mb-3 w-full rounded-lg object-cover ${featured ? 'aspect-[2/1]' : 'aspect-[4/3]'}`}
+        />
+      )}
       <div className="flex items-start justify-between gap-3">
         <h3 className="font-display text-xl font-semibold text-content">{name}</h3>
         {kindLabel && <Badge variant="gold">{kindLabel}</Badge>}

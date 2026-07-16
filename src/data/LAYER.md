@@ -20,22 +20,21 @@ data/
 ├── types/        Contratos: interfaces y enums (la "forma" de los datos)
 │   ├── enums.ts
 │   └── festival.ts          (root + sub-interfaces del dominio)
-├── content/      Instancias: los valores reales (invitación 2024), por dominio
-│   ├── identity.ts          grupo, lugar, aniversario
-│   ├── directiva.ts         presidentes (actual + entrante)
+├── content/      Instancias: los valores reales (invitación 2026), por dominio
+│   ├── identity.ts          grupo, lugar
+│   ├── directiva.ts         presidentes (gestión actual)
 │   ├── prayer.ts            oración (texto literal)
-│   ├── letter.ts            carta de invitación (texto literal)
-│   ├── schedule.ts          actos previos + 4 días
-│   ├── blocks.ts            9 bloques
-│   ├── bands.ts             banda principal + grupos + coreógrafo
-│   ├── credits.ts           imprenta
+│   ├── letter.ts            agradecimiento (texto literal)
+│   ├── schedule.ts          actos previos + 4 días centrales
+│   ├── blocks.ts            11 bloques
+│   ├── bands.ts             banda principal + grupos que amenizan
 │   └── festival.ts          compone todo en FESTIVAL
 └── index.ts      Barrel público — ÚNICA puerta de entrada para la UI
 ```
 
-> Los datos son **de 2024 (prueba)**. Para el año vigente se editan los archivos de
-> `content/` (marcados con notas "actualizar"); los ítems no confirmados llevan
-> `confirmed:false` o campos opcionales (no se inventan datos).
+> Los datos son **de la invitación física oficial 2026**. Para el año vigente se
+> editan los archivos de `content/` (marcados con notas "actualizar"); los ítems no
+> confirmados llevan `confirmed:false` o campos opcionales (no se inventan datos).
 
 - **`types/`** = el **esquema**. Lo que valida TypeScript. No contiene valores,
   solo `interface`, `type` y `enum`.

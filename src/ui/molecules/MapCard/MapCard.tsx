@@ -1,11 +1,10 @@
 /**
  * MapCard — MOLECULE.
  *
- * Location card: an elegant placeholder "map" + venue/city and a button that
- * opens the location in Google Maps. Domain agnostic (takes plain props).
+ * Location card: venue/city and a button that opens the location in Google Maps.
+ * Domain agnostic (takes plain props).
  */
 
-import { ImagePlaceholder } from '@/ui/atoms/ImagePlaceholder'
 import { IconLabel, PinIcon } from '@/ui/atoms/IconLabel'
 
 export interface MapCardProps {
@@ -18,7 +17,6 @@ export interface MapCardProps {
 export function MapCard({ venue, city, country, mapUrl }: MapCardProps) {
   return (
     <div className="overflow-hidden rounded-2xl border border-line bg-surface-2/70">
-      <ImagePlaceholder label="Mapa de ubicación" className="aspect-[16/9] w-full" />
       <div className="flex flex-col gap-3 p-6 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-col gap-1">
           <IconLabel icon={<PinIcon />} className="font-display text-lg text-content">

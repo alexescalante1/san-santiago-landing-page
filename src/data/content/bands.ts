@@ -1,35 +1,34 @@
 /**
- * Bands and musical groups (2024 invitation data).
+ * Bands and musical groups (2026 invitation data — official printed invitation).
  *
- * NOTE: 2024 sample data. Update the contracted bands/groups for the current year.
+ * Banda principal: "La Grande" de Rufo Condori.
+ * Amenizan: Romanza, Las Reynas del Sur y Su Magestad Deysi de la Cruz.
+ * (La retreta del miércoles 29 la ofrece la "Banda Orquesta La Grande de Puno";
+ *  esa mención vive en el cronograma, no como grupo que ameniza.)
+ *
+ * NOTE: actualizar las bandas/grupos contratados para el año vigente.
  */
 
 import { BandKind } from '../types/enums'
-import type { Band, Choreographer, MusicalGroup } from '../types/festival'
+import type { Band, MusicalGroup } from '../types/festival'
 
 export const MAIN_BAND: Band = {
-  name: 'Institución Musical Banda Orquesta "La Grande Internacional"',
+  name: 'Institución Musical Banda Orquesta "La Grande"',
   role: 'Banda principal',
-  director: 'Lic. Tony Cancino',
-  slogan: 'Date el gusto de bailar con la mejor',
+  director: 'Rufo Condori',
+  image: '/img/amenizan/banda-la-grande.webp',
 }
 
 export const MUSICAL_GROUPS: MusicalGroup[] = [
+  { name: 'Romanza', kind: BandKind.Cumbia, image: '/img/amenizan/romanza.webp' },
   {
-    name: 'Rosa María del Perú',
-    tagline: 'Las Sensuales del Sentimiento Huanca',
+    name: 'Las Reynas del Sur',
     kind: BandKind.Cumbia,
+    image: '/img/amenizan/las-reynas-del-sur.webp',
   },
   {
-    name: 'Agrupación Sabrosos de Yony Condori',
-    tagline: 'Kumbre — Sonido y Luces',
+    name: 'Su Magestad Deysi de la Cruz',
     kind: BandKind.Cumbia,
+    image: '/img/amenizan/deysi-de-la-cruz.webp',
   },
-  { name: 'Romanza', kind: BandKind.Cumbia },
-  { name: 'Johnny Rollano y su Grupo Enlace', kind: BandKind.Cumbia },
 ]
-
-export const CHOREOGRAPHER: Choreographer = {
-  name: 'Adolfo Chaucha',
-  confirmed: false,
-}

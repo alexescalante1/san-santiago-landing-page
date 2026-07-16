@@ -9,12 +9,15 @@ import { Section } from '@/ui/templates/Section'
 import { SectionHeading } from '@/ui/molecules/SectionHeading'
 import { PersonCard } from '@/ui/molecules/PersonCard'
 
+/** "Mariluz, Mirian y Alex" — natural Spanish list (comma-separated + final "y"). */
+function joinNames(names: string[]): string {
+  if (names.length <= 1) return names.join('')
+  return `${names.slice(0, -1).join(', ')} y ${names[names.length - 1]}`
+}
+
 export function Presidents() {
   const { current } = FESTIVAL.directiva
-  const childrenNote =
-    current.children && current.children.length > 0
-      ? `e hijos: ${current.children.join(', ')}`
-      : undefined
+  const children = current.children ?? []
 
   return (
     <Section id="presidentes">
@@ -25,15 +28,29 @@ export function Presidents() {
           subtitle="Anfitriones de la festividad en honor al Apóstol Santiago."
         />
 
-        <div className="grid w-full max-w-3xl gap-6 sm:grid-cols-2">
-          <PersonCard
-            withAvatar
-            role="Presidente"
-            name={current.president}
-            note={childrenNote}
-          />
-          {current.presidenta && (
-            <PersonCard withAvatar role="Presidenta" name={current.presidenta} />
+        <div className="flex w-full max-w-3xl flex-col items-center gap-6">
+          <div className="grid w-full gap-6 sm:grid-cols-2">
+            <PersonCard
+              withAvatar
+              role="Presidente"
+              name={current.president}
+              photo={current.presidentPhoto}
+            />
+            {current.presidenta && (
+              <PersonCard
+                withAvatar
+                role="Presidenta"
+                name={current.presidenta}
+                photo={current.presidentaPhoto}
+              />
+            )}
+          </div>
+
+          {children.length > 0 && (
+            <p className="text-center text-muted">
+              Junto a sus hijos{' '}
+              <span className="font-medium text-content">{joinNames(children)}</span>
+            </p>
           )}
         </div>
       </div>

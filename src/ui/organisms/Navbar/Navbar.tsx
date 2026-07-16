@@ -18,7 +18,7 @@ interface NavItem {
 const NAV_ITEMS: NavItem[] = [
   { id: 'oracion', label: 'Oración' },
   { id: 'presidentes', label: 'Presidentes' },
-  { id: 'invitacion', label: 'Invitación' },
+  { id: 'invitacion', label: 'Agradecimiento' },
   { id: 'programa', label: 'Programa' },
   { id: 'bloques', label: 'Bloques' },
   { id: 'bandas', label: 'Bandas' },

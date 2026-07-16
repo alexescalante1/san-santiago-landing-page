@@ -1,7 +1,12 @@
 /**
- * Dance blocks / sub-groups (2024 invitation data).
+ * Dance blocks / sub-groups (2026 invitation data — official printed invitation).
  *
- * NOTE: 2024 sample data. Blocks and presidents may change each year.
+ * Son 11 bloques. "Suma Chuymanis" lleva DOS fotos (el contingente de varones y
+ * el de mujeres), pero es UN solo bloque con el mismo presidente. Los nombres
+ * completos vienen de las fotos oficiales del grupo (los tiles impresos los
+ * abreviaban).
+ *
+ * NOTE: los bloques y presidentes pueden cambiar cada año.
  */
 
 import type { Block } from '../types/festival'
@@ -9,48 +14,71 @@ import type { Block } from '../types/festival'
 export const BLOCKS: Block[] = [
   {
     order: 1,
-    name: 'Poderosos Kharisiris Fe y Elegancia',
-    presidents: 'Sr. Agustín Merma Gómez y Sra. Yeny Mamani Gutiérrez',
+    name: 'Los Super Compadres y Sus Cholitas Caprichosas',
+    presidents: 'Pte. Néstor Tula y Esposa',
+    images: ['/img/bloques/bloque-01-super-compadres.webp'],
   },
   {
     order: 2,
-    name: 'Los Rebeldes',
-    presidents: 'Sr. Santos A. Catari Choque y Sra. Yaneth Mamani Cartagena',
+    name: 'Suma Chuymanis',
+    presidents: 'Pte. Braulio Mamani y Esposa',
+    images: [
+      '/img/bloques/bloque-02-suma-chuymanis-varones.webp',
+      '/img/bloques/bloque-02-suma-chuymanis-mujeres.webp',
+    ],
   },
   {
     order: 3,
-    name: 'Súper Compadres y Sus Cholitas Caprichositas',
-    presidents: 'Sr. Hilario Villalta Vilca y Sra. Rebeca Condori Maquera',
+    name: 'Poderosos Kharisiris Fe y Elegancia',
+    presidents: 'Pte. Joel Mamani y Esposa',
+    images: ['/img/bloques/bloque-03-poderosos-kharisiris.webp'],
   },
   {
     order: 4,
-    name: 'Morenos Elegantes',
-    presidents: 'Sr. Edwin Choque Contreras y Señora',
+    name: 'Los Rebeldes',
+    presidents: 'Pte. Alan Rubén y Esposa',
+    images: ['/img/bloques/bloque-04-los-rebeldes.webp'],
   },
   {
     order: 5,
-    name: 'Wayna Lisos',
-    presidents: 'Sr. Ángel Mamani Llanos y Sra. Amelia Choque Mamani',
+    name: 'Huayna Lisos',
+    presidents: 'Srta. Roxana Quispe',
+    images: ['/img/bloques/bloque-05-huayna-lisos.webp'],
   },
   {
     order: 6,
-    name: 'Las Joviales',
-    presidents: 'Sra. Milagros Contreras Castelo y Familia',
+    name: 'La Gran Familia',
+    presidents: 'Pte. Jhon Ramos y Esposa',
+    images: ['/img/bloques/bloque-06-la-gran-familia.webp'],
   },
   {
     order: 7,
-    name: 'La Gran Familia',
-    presidents: 'Sra. Sonia R. Mamani Ramos',
+    name: 'Cholitas Incomparables',
+    presidents: 'Pta. María R. Pino',
+    images: ['/img/bloques/bloque-07-cholitas-incomparables.webp'],
   },
   {
     order: 8,
-    name: 'Los Apus Morenos y Sus Mamapachas',
-    presidents: 'Sr. Ranulfo Chino Chino y Sra. Celia Salcedo Curasi',
+    name: 'Las Joviales',
+    presidents: 'Pta. Gloria Catari',
+    images: ['/img/bloques/bloque-08-las-joviales.webp'],
   },
   {
     order: 9,
-    name: 'Suma Chuymanis',
-    presidents: 'Pareja de presidentes por confirmar',
-    confirmed: false,
+    name: 'Los Apus Morenos y Sus Mamapachas',
+    presidents: 'Pte. Rufo Choque y Esposa',
+    images: ['/img/bloques/bloque-09-apus-morenos.webp'],
+  },
+  {
+    order: 10,
+    name: 'Amistad Intocable',
+    presidents: 'Pte. Yonatan Tula y Esposa',
+    images: ['/img/bloques/bloque-10-amistad-intocable.webp'],
+  },
+  {
+    order: 11,
+    name: 'Los Indomables',
+    presidents: 'Pta. Rosabel Maron',
+    images: ['/img/bloques/bloque-11-los-indomables.webp'],
   },
 ]

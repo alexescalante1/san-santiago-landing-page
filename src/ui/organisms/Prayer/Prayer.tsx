@@ -19,10 +19,19 @@ export function Prayer() {
         <SectionHeading eyebrow="Devoción" title={prayer.title} />
 
         <div className="grid w-full items-center gap-10 md:grid-cols-[2fr_3fr]">
-          <ImagePlaceholder
-            label={prayer.imageCaption}
-            className="mx-auto aspect-[4/5] w-full max-w-xs"
-          />
+          {prayer.image ? (
+            <img
+              src={prayer.image}
+              alt={prayer.imageCaption}
+              loading="lazy"
+              className="mx-auto aspect-square w-full max-w-xs rounded-2xl border border-line object-cover"
+            />
+          ) : (
+            <ImagePlaceholder
+              label={prayer.imageCaption}
+              className="mx-auto aspect-[4/5] w-full max-w-xs"
+            />
+          )}
 
           <blockquote className="border-l-2 border-guinda-600/60 pl-6">
             <p className="font-display text-lg leading-relaxed text-content italic sm:text-xl">

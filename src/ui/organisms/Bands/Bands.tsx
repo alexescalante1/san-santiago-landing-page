@@ -36,6 +36,7 @@ export function Bands() {
             director={mainBand.director}
             tagline={mainBand.slogan}
             kindLabel={mainBand.role}
+            image={mainBand.image}
           />
         </div>
 
@@ -46,6 +47,7 @@ export function Bands() {
               name={group.name}
               tagline={group.tagline}
               kindLabel={group.kind ? KIND_LABEL[group.kind] : undefined}
+              image={group.image}
             />
           ))}
         </div>

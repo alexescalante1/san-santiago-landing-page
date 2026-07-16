@@ -4,7 +4,8 @@
  * These interfaces describe WHAT the data looks like. The actual values live in
  * `data/content/`. Keep this file free of values — only types belong here.
  *
- * Modeled from the printed 2024 invitation (see NEGOCIO/*.md).
+ * Modeled from the official printed 2026 invitation
+ * (see invitacion_fisica/TRANSCRIPCION-INVITACION-2026.md).
  */
 
 import type { BandKind, DanceType } from './enums'
@@ -31,6 +32,10 @@ export interface PresidentialCouple {
   president: string
   presidenta?: string
   children?: string[]
+  /** Public path to the president's photo (e.g. "/img/presidentes/….webp"). */
+  presidentPhoto?: string
+  /** Public path to the presidenta's photo. */
+  presidentaPhoto?: string
 }
 
 /** Board / leadership for the current management. */
@@ -44,6 +49,8 @@ export interface Prayer {
   body: string
   /** Caption shown under the saint's image. */
   imageCaption: string
+  /** Public path to the saint's image (e.g. "/img/santiago-apostol.webp"). */
+  image?: string
 }
 
 /** Formal invitation letter from the president. */
@@ -51,7 +58,7 @@ export interface InvitationLetter {
   heading: string
   subheading: string
   paragraphs: string[]
-  /** e.g. "Puno, Julio del 2024". */
+  /** e.g. "Att. Presidentes 2026". */
   signoff: string
 }
 
@@ -90,6 +97,11 @@ export interface Block {
   presidents: string
   /** False when presidents are still to be confirmed. */
   confirmed?: boolean
+  /**
+   * Public paths to the block photos. Usually one; "Suma Chuymanis" carries two
+   * (the men's and the women's contingents).
+   */
+  images?: string[]
 }
 
 /** The main band hired for the festival. */
@@ -98,6 +110,8 @@ export interface Band {
   role?: string
   director?: string
   slogan?: string
+  /** Public path to the band's promo image. */
+  image?: string
 }
 
 /** A musical group that performs / amenizes the festival. */
@@ -105,6 +119,8 @@ export interface MusicalGroup {
   name: string
   tagline?: string
   kind?: BandKind
+  /** Public path to the group's promo image. */
+  image?: string
 }
 
 /** Choreographer credit. */
@@ -136,7 +152,8 @@ export interface Festival {
   /** Human-readable central dates, e.g. "28, 29, 30 y 31 de julio". */
   eventDatesLabel: string
   location: Location
-  anniversary: Anniversary
+  /** Optional — the 2026 invitation declares no anniversary/management number. */
+  anniversary?: Anniversary
   directiva: Directiva
   prayer: Prayer
   invitationLetter: InvitationLetter
@@ -146,5 +163,6 @@ export interface Festival {
   mainBand: Band
   musicalGroups: MusicalGroup[]
   choreographer?: Choreographer
-  credits: Credits
+  /** Optional — printer credits are not present in the 2026 invitation. */
+  credits?: Credits
 }

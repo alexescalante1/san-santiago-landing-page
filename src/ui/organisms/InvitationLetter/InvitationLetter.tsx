@@ -1,7 +1,8 @@
 /**
- * InvitationLetter (Carta) — ORGANISM.
+ * InvitationLetter (Agradecimiento) — ORGANISM.
  *
- * The formal invitation letter as an elegant card, with the literal 2024 text.
+ * The presidents' thank-you note as an elegant card, with the literal 2026 text
+ * from the printed invitation.
  */
 
 import { FESTIVAL } from '@/data'
@@ -15,7 +16,11 @@ export function InvitationLetter() {
   return (
     <Section id="invitacion" alt>
       <div className="flex flex-col items-center gap-12">
-        <SectionHeading eyebrow="Carta" title={letter.heading} subtitle={letter.subheading} />
+        <SectionHeading
+          eyebrow="Presidentes 2026"
+          title={letter.heading}
+          subtitle={letter.subheading}
+        />
 
         <CornerFrame className="w-full max-w-3xl p-8 sm:p-10">
           <div className="flex flex-col gap-5 text-content/90">

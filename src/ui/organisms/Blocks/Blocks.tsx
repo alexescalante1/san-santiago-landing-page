@@ -27,6 +27,7 @@ export function Blocks() {
               name={block.name}
               presidents={block.presidents}
               confirmed={block.confirmed}
+              images={block.images}
             />
           ))}
         </div>
