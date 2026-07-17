@@ -20,7 +20,9 @@ export const PRELIMINARY_EVENTS: PreliminaryEvent[] = [
   { date: 'Sábado 18 de julio', time: '6:30 p.m.', title: 'Ensayo general' },
   { date: 'Domingo 19 de julio', time: '6:30 p.m.', title: 'Ensayo general' },
   { date: 'Jueves 23 de julio', time: '6:30 p.m.', title: 'Ensayo general' },
-  { date: 'Domingo 26 de julio', time: '6:30 p.m.', title: 'Ensayo general' },
+  // El impreso solo dice "Ensayo general"; los organizadores precisan que el del
+  // 26 es el de coreografía.
+  { date: 'Domingo 26 de julio', time: '6:30 p.m.', title: 'Ensayo general (coreografía)' },
   {
     date: 'Lunes 27 de julio',
     time: '8:00 a.m.',
